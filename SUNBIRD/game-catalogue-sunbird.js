@@ -1,7 +1,7 @@
 // @description Search the game catalogue and view multiplayer status labels
 // @version 1.0.0
 // @author Dane
-// @permissions http,gateway
+// @permissions gateway http
 
 const DATA_URL = "https://imbypass.pw/mp/_games.json";
 const TARGET_GUILD_ID = "1276133271079620720";
