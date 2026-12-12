@@ -64,5 +64,4 @@ After making changes, rebuild Vencord and restart Discord to load the updated pl
 - This plugin does not provide game downloads or multiplayer setup instructions.
 
 ## License
-
-No license has been specified. Unless a license is added to this repository, standard copyright restrictions apply.
+This repository uses the Apache-2 license. 
